@@ -292,6 +292,15 @@
       text-shadow:0 1px 2px rgba(0,0,0,.65);
     }
 
+    .cover span,
+    .cover strong{
+      display:none;
+    }
+
+    .cover.no-left-strip:before{
+      display:none;
+    }
+
     .record h3{
       font-family:Georgia,serif;
       font-size:1.1rem;
@@ -571,8 +580,9 @@
           detailWhatToTry: "Choose a module, see how the podcast is created, and listen to a preview.",
           ctaText: "Try an AI-generated podcast",
           url: "https://aiskillsnavigator.microsoft.com/en-us/player?catalogId=module-17b6568933a4fdc7bdcaa1911576b22ac47173f39ef0127bb12485f8c560341e",
-          cover: "linear-gradient(140deg,#4a1d7a 0 38%,#ff3f9a 38% 68%,#ffb347 68% 100%)",
-          tag: "Side A"
+          cover: "url('transform-content-with-ai-cover-framed.png') center / cover no-repeat",
+          tag: "Side A",
+          noLeftStrip: true
         },
         {
           id: "skilling",
@@ -585,8 +595,9 @@
           detailWhatToTry: "Open a session, ask the coach a question, and see how it supports your learning.",
           ctaText: "Explore a skilling session",
           url: "https://aiskillsnavigator.microsoft.com/en-us/explore/search?type=skillingsession",
-          cover: "linear-gradient(90deg,#111 0 40%,transparent 40% 100%),repeating-linear-gradient(135deg,#22b24b 0 18px,#0f1312 18px 36px),#22b24b",
-          tag: "Side B"
+          cover: "url('skilling-sessions-cover.png') center / cover no-repeat",
+          tag: "Side B",
+          noLeftStrip: true
         },
         {
           id: "mindset",
@@ -599,8 +610,9 @@
           detailWhatToTry: "Watch the preview of High-Performance Mindsets for a Changing World, then explore the course in AI Skills Navigator.",
           ctaText: "Watch the course preview",
           url: "https://aiskillsnavigator.microsoft.com/en-us/explore/search/video-b958f193e6f069f9e81d26605efb5c2074c349e3bb6b56c76ff25cb4add30840",
-          cover: "radial-gradient(circle at 72% 52%,#1d7483 0 15%,transparent 15% 100%),repeating-radial-gradient(circle at 72% 52%,#2ab6b8 0 10px,#0d5e75 10px 20px),#1eaab0",
-          tag: "Bonus Track"
+          cover: "url('human-skills-cover.png') center / cover no-repeat",
+          tag: "Bonus Track",
+          noLeftStrip: true
         }
       ];
 
@@ -653,10 +665,11 @@
           const card = document.createElement("button");
           card.type = "button";
           card.className = "record";
+          card.setAttribute("data-record-id", exp.id);
           card.setAttribute("aria-label", "Open details for " + exp.menuTitle);
 
           card.innerHTML = `
-            <div class="cover" style="--cover:${exp.cover}" aria-hidden="true">
+            <div class="cover${exp.noLeftStrip ? " no-left-strip" : ""}" style="--cover:${exp.cover}" aria-hidden="true">
               <span>Listening Lounge</span>
               <strong>${exp.menuTitle}</strong>
               <span>${exp.tag}</span>
