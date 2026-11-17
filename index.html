@@ -393,6 +393,21 @@
       text-wrap:balance;
     }
 
+    .detail-cover.artwork-only{
+      aspect-ratio:4 / 3;
+      padding:0;
+      background:var(--cover);
+      background-color:#111;
+      border-radius:5px;
+      box-shadow:18px 24px 35px rgba(0,0,0,.45);
+    }
+
+    .detail-cover.artwork-only:before,
+    .detail-cover.artwork-only span,
+    .detail-cover.artwork-only strong{
+      display:none;
+    }
+
     .detail-copy > p:not(.eyebrow){
       color:var(--muted);
       font-size:1rem;
@@ -653,6 +668,7 @@
         detailCover.style.setProperty("--cover", exp.cover);
         detailCoverTitle.textContent = exp.menuTitle;
         detailCoverTag.textContent = exp.tag;
+        detailCover.classList.toggle("artwork-only", !!exp.noLeftStrip);
 
         browse.classList.add("hidden");
         detail.classList.remove("hidden");
