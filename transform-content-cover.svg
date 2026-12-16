@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900">
+  <rect width="1200" height="900" fill="#102849"/>
+  <rect x="0" y="0" width="1200" height="900" fill="none" stroke="#3de5ef" stroke-width="18"/>
+  <g fill="#ec3fb8"><circle cx="1010" cy="145" r="210"/><circle cx="1010" cy="145" r="132" fill="#102849"/><circle cx="1010" cy="145" r="62" fill="#ec3fb8"/></g>
+  <g fill="#b9ef4b"><path d="M0 610L240 420l190 190-190 190H0z"/><path d="M780 900l165-230 255 180v70z"/></g>
+  <g fill="#32d9df"><path d="M40 120h250v250H40z" transform="rotate(-12 165 245)"/><circle cx="425" cy="190" r="95"/></g>
+  <g fill="none" stroke="#31d8df" stroke-width="34" stroke-linecap="round">
+    <path d="M205 675c70-145 170-145 240 0s170 145 240 0 170-145 240 0"/>
+  </g>
+  <path d="M720 210l210 120-210 120z" fill="#ec3fb8" stroke="#102849" stroke-width="22"/>
+  <text x="85" y="105" fill="#74edf2" font-family="Arial, sans-serif" font-size="36" font-weight="900" letter-spacing="8">SKILLS QUEST</text>
+  <text x="82" y="430" fill="#ffffff" font-family="Arial, sans-serif" font-size="112" font-weight="900" letter-spacing="-5">TRANSFORM</text>
+  <text x="82" y="535" fill="#ffffff" font-family="Arial, sans-serif" font-size="112" font-weight="900" letter-spacing="-5">CONTENT</text>
+  <text x="82" y="640" fill="#b9ef4b" font-family="Arial, sans-serif" font-size="112" font-weight="900" letter-spacing="-5">WITH AI</text>
+  <g fill="#ffffff"><rect x="78" y="790" width="20" height="48"/><rect x="106" y="790" width="20" height="48"/><rect x="134" y="790" width="20" height="48"/><rect x="162" y="790" width="20" height="48"/><rect x="190" y="790" width="20" height="48"/></g>
+  <text x="250" y="825" fill="#74edf2" font-family="Arial, sans-serif" font-size="30" font-weight="900" letter-spacing="5">SIDE A · AUDIO</text>
+</svg>

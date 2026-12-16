@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900">
+  <rect width="1200" height="900" fill="#17274f"/>
+  <rect x="22" y="22" width="1156" height="856" fill="none" stroke="#ec3fb8" stroke-width="16"/>
+  <g>
+    <circle cx="205" cy="205" r="145" fill="#ff8b23"/>
+    <circle cx="205" cy="205" r="88" fill="#ec3fb8"/>
+    <circle cx="205" cy="205" r="28" fill="#17274f"/>
+  </g>
+  <g fill="#7657dc"><path d="M720 0h480v330H720z"/><circle cx="920" cy="325" r="190"/></g>
+  <g fill="#33d7df"><path d="M0 650l260-210 260 210-260 210H0z"/><circle cx="950" cy="670" r="130"/></g>
+  <g fill="#b9ef4b"><path d="M430 0h210l-105 220z"/><circle cx="1060" cy="155" r="65"/></g>
+  <g transform="translate(520 170)">
+    <path d="M65 240c0-100 80-180 180-180s180 80 180 180v80H65z" fill="#ec3fb8"/>
+    <circle cx="245" cy="115" r="65" fill="#17274f"/>
+    <path d="M65 320h360v75H65z" fill="#ff8b23"/>
+  </g>
+  <text x="78" y="105" fill="#ffb74a" font-family="Arial, sans-serif" font-size="36" font-weight="900" letter-spacing="8">SKILLS QUEST</text>
+  <text x="78" y="600" fill="#ffffff" font-family="Arial, sans-serif" font-size="106" font-weight="900" letter-spacing="-5">HUMAN SKILLS</text>
+  <text x="78" y="704" fill="#b9ef4b" font-family="Arial, sans-serif" font-size="106" font-weight="900" letter-spacing="-5">FOR A CHANGING</text>
+  <g fill="#ffffff"><rect x="980" y="815" width="18" height="38"/><rect x="1006" y="815" width="18" height="38"/><rect x="1032" y="815" width="18" height="38"/><rect x="1058" y="815" width="18" height="38"/><rect x="1084" y="815" width="18" height="38"/></g>
+  <text x="78" y="842" fill="#ffffff" font-family="Arial, sans-serif" font-size="27" font-weight="900" letter-spacing="5">BONUS TRACK · MINDSETS</text>
+</svg>

@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900">
+  <rect width="1200" height="900" fill="#132d4f"/>
+  <rect x="18" y="18" width="1164" height="864" fill="none" stroke="#7744e8" stroke-width="16"/>
+  <g>
+    <polygon points="150,160 390,70 580,210 340,310" fill="#ec3fb8"/>
+    <polygon points="340,310 580,210 610,430 370,520" fill="#33d7df"/>
+    <polygon points="150,160 340,310 370,520 130,420" fill="#7657dc"/>
+  </g>
+  <g transform="translate(660 70)">
+    <polygon points="180,0 430,145 430,380 180,520 0,380 0,145" fill="#b9ef4b"/>
+    <polygon points="180,0 430,145 180,270 0,145" fill="#6ee1d4"/>
+    <polygon points="180,270 430,145 430,380 180,520" fill="#32a9d2"/>
+    <polygon points="0,145 180,270 180,520 0,380" fill="#ec3fb8"/>
+  </g>
+  <g fill="#ec3fb8"><circle cx="1040" cy="760" r="150"/><circle cx="1040" cy="760" r="72" fill="#132d4f"/></g>
+  <text x="78" y="105" fill="#33d7df" font-family="Arial, sans-serif" font-size="36" font-weight="900" letter-spacing="8">SKILLS QUEST</text>
+  <text x="78" y="615" fill="#ffffff" font-family="Arial, sans-serif" font-size="118" font-weight="900" letter-spacing="-6">SKILLING</text>
+  <text x="78" y="730" fill="#b9ef4b" font-family="Arial, sans-serif" font-size="118" font-weight="900" letter-spacing="-6">SESSIONS</text>
+  <g fill="#ffffff"><rect x="78" y="815" width="18" height="38"/><rect x="104" y="815" width="18" height="38"/><rect x="130" y="815" width="18" height="38"/><rect x="156" y="815" width="18" height="38"/><rect x="182" y="815" width="18" height="38"/></g>
+  <text x="232" y="842" fill="#33d7df" font-family="Arial, sans-serif" font-size="28" font-weight="900" letter-spacing="5">SIDE B · LEARN</text>
+</svg>
